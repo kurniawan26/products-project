@@ -5,6 +5,7 @@ import { HelloWave } from '@/components/hello-wave';
 import ParallaxScrollView from '@/components/parallax-scroll-view';
 import { ThemedText } from '@/components/themed-text';
 import { ThemedView } from '@/components/themed-view';
+import { Button, ButtonText } from '@/components/ui/button';
 import { Link } from 'expo-router';
 
 export default function HomeScreen() {
@@ -18,7 +19,10 @@ export default function HomeScreen() {
         />
       }>
       <ThemedView style={styles.titleContainer}>
-        <ThemedText type="title">Welcome!</ThemedText>
+        <ThemedText type="title">asasaksjaks!</ThemedText>
+        <Button variant="solid" size="md" action="primary">
+          <ButtonText>Click me</ButtonText>
+        </Button>
         <HelloWave />
       </ThemedView>
       <ThemedView style={styles.stepContainer}>
